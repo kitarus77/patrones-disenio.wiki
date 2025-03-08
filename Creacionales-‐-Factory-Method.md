@@ -21,6 +21,7 @@ public interface PagoService {
 public class PagoPayPalService implements PagoService {
     @Override
     public void procesarPago() {
+        // Lógica asociada al método de pago de Paypal
         System.out.println("Procesando pago con PayPal");
     }
 }
@@ -29,6 +30,7 @@ public class PagoPayPalService implements PagoService {
 public class PagoTarjetaCreditoService implements PagoService {
     @Override
     public void procesarPago() {
+        // Lógica asociada al método de pago de Tarjeta de Crédito
         System.out.println("Procesando pago con Tarjeta de Crédito");
     }
 }
@@ -71,4 +73,3 @@ public class PagoController {
     }
 }
 ```
-![image](https://github.com/user-attachments/assets/f27bdc8f-3e9d-49e1-8320-586cfef0d99f)
