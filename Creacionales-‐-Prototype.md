@@ -8,6 +8,10 @@ Es útil cuando la creación de un objeto es costosa o complicada, y preferimos 
 **2. Se necesita crear objetos similares de manera eficiente.** Si varios objetos comparten propiedades o comportamientos similares, puedes clonar un objeto base y luego modificar solo lo que sea necesario.<br>
 **3. Cuando no quieres acoplarte a clases concretas.** Si no quieres depender de la creación de objetos directamente por su clase concreta, puedes utilizar un objeto prototipo y clonarlo sin conocer los detalles exactos de la clase.
 
+## Resumen
+* El Prototype es un patrón creacional que permite crear nuevos objetos clonando un objeto existente (prototipo) en lugar de crear uno nuevo desde cero.
+* Es útil cuando la creación de un objeto es costosa o cuando necesitamos instanciar objetos similares con ligeras variaciones.
+
 ## Ejemplo del patrón Prototype en Java - Spring Boot
 1. Definir la interfaz Prototype
 ```java
