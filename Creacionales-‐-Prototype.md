@@ -4,8 +4,8 @@ Este patrón permite copiar objetos existentes sin depender de sus clases exacta
 Es útil cuando la creación de un objeto es costosa o complicada, y preferimos reutilizar una instancia existente (prototipo) para crear nuevas instancias con características similares.
 
 ## ¿Cuándo usar el patrón Prototype?
-**1. La creación de objetos es costosa.** Si la creación de un objeto lleva mucho tiempo o recursos (por ejemplo, objetos complejos, con muchas dependencias o configuraciones), puedes crear un prototipo y clonar este objeto para obtener nuevos objetos con el mismo estado.
-**2. Se necesita crear objetos similares de manera eficiente.** Si varios objetos comparten propiedades o comportamientos similares, puedes clonar un objeto base y luego modificar solo lo que sea necesario.
+**1. La creación de objetos es costosa.** Si la creación de un objeto lleva mucho tiempo o recursos (por ejemplo, objetos complejos, con muchas dependencias o configuraciones), puedes crear un prototipo y clonar este objeto para obtener nuevos objetos con el mismo estado.<br>
+**2. Se necesita crear objetos similares de manera eficiente.** Si varios objetos comparten propiedades o comportamientos similares, puedes clonar un objeto base y luego modificar solo lo que sea necesario.<br>
 **3. Cuando no quieres acoplarte a clases concretas.** Si no quieres depender de la creación de objetos directamente por su clase concreta, puedes utilizar un objeto prototipo y clonarlo sin conocer los detalles exactos de la clase.
 
 ## Ejemplo del patrón Prototype en Java - Spring Boot
