@@ -4,36 +4,26 @@ Este patrón permite copiar objetos existentes sin depender de sus clases exacta
 Es útil cuando la creación de un objeto es costosa o complicada, y preferimos reutilizar una instancia existente (prototipo) para crear nuevas instancias con características similares.
 
 ## ¿Cuándo usar el patrón Prototype?
-1. La creación de objetos es costosa. Si la creación de un objeto lleva mucho tiempo o recursos (por ejemplo, objetos complejos, con muchas dependencias o configuraciones), puedes crear un prototipo y clonar este objeto para obtener nuevos objetos con el mismo estado.
-2. Se necesita crear objetos similares de manera eficiente. Si varios objetos comparten propiedades o comportamientos similares, puedes clonar un objeto base y luego modificar solo lo que sea necesario.
-3. Cuando no quieres acoplarte a clases concretas. Si no quieres depender de la creación de objetos directamente por su clase concreta, puedes utilizar un objeto prototipo y clonarlo sin conocer los detalles exactos de la clase.
+**1. La creación de objetos es costosa.** Si la creación de un objeto lleva mucho tiempo o recursos (por ejemplo, objetos complejos, con muchas dependencias o configuraciones), puedes crear un prototipo y clonar este objeto para obtener nuevos objetos con el mismo estado.
+**2. Se necesita crear objetos similares de manera eficiente.** Si varios objetos comparten propiedades o comportamientos similares, puedes clonar un objeto base y luego modificar solo lo que sea necesario.
+**3. Cuando no quieres acoplarte a clases concretas.** Si no quieres depender de la creación de objetos directamente por su clase concreta, puedes utilizar un objeto prototipo y clonarlo sin conocer los detalles exactos de la clase.
 
 ## Ejemplo del patrón Prototype en Java - Spring Boot
 1. Definir la interfaz Prototype
 ```java
 @Getter
 @Setter
-public class Orden implements Prototype {
-    private String id;
-    private String estado;
-    
-    public Orden(String id, String estado) {
-        this.id = id;
-        this.estado = estado;
-    }
+@AllArgsConstructor
+@ToString
+public class Producto implements Prototype {
+    private String nombre;
+    private double precio;
 
-    // Método clonar
     @Override
     public Prototype clonar() {
-        return new Orden(this.id, this.estado);
-    }
-    
-    @Override
-    public String toString() {
-        return "Orden ID: " + id + ", Estado: " + estado;
+        return new Producto(this.nombre, this.precio);
     }
 }
-
 ```
 2. Crear un servicio para manejar las órdenes
 ```java
