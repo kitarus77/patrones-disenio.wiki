@@ -2,10 +2,10 @@
 El Factory Method es un patrón de diseño creacional que proporciona una forma de crear objetos sin especificar la clase exacta del objeto que se va a crear. En lugar de instanciar directamente una clase, se delega la responsabilidad de la creación a una subclase o a un método específico (factory method). El patrón Factory Method es utilizado cuando tienes una superclase o interfaz con múltiples implementaciones, y necesitas crear objetos de estas implementaciones de manera flexible.
 
 ## ¿Cuándo usar el Factory Method?
-1. No sabes de antemano qué clase exacta necesitas instanciar.
-2. Quieres delegar la creación de objetos a una subclase.
-3. Tu sistema debe ser flexible y escalable, permitiendo agregar nuevos tipos de objetos sin cambiar el código cliente.
-4. Quieres centralizar la lógica de creación. El patrón Factory permite controlar cómo se instancian los objetos, facilitando la administración del ciclo de vida de los mismos.
+**1. No sabes de antemano qué clase exacta necesitas instanciar.**<br>
+**2. Quieres delegar la creación de objetos a una subclase.**<br>
+**3. Tu sistema debe ser flexible y escalable,** permitiendo agregar nuevos tipos de objetos sin cambiar el código cliente.<br>
+**4. Quieres centralizar la lógica de creación.** El patrón Factory permite controlar cómo se instancian los objetos, facilitando la administración del ciclo de vida de los mismos.
 
 ## Resumen
 * El Factory Method es un patrón creacional que permite delegar la creación de objetos a una subclase.
