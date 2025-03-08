@@ -22,12 +22,16 @@
 ## Comportamiento
 | Nombre | Descripción | Enlace |
 |--------------|--------------|--------------|
-|  |  | Guía de uso |
-|  |  | Guía de uso |
-|  |  | Guía de uso |
-|  |  | Guía de uso |
-|  |  | Guía de uso |
-|  |  | Guía de uso |
+| Chain Responsability | Permite pasar solicitudes a lo largo de una cadena de manejadores. Al recibir una solicitud, cada manejador decide si la procesa o si la pasa al siguiente manejador de la cadena. | Guía de uso |
+| Command | Convierte una solicitud en un objeto independiente que contiene toda la información sobre la solicitud. Esta transformación te permite parametrizar los métodos con diferentes solicitudes, retrasar o poner en cola la ejecución de una solicitud y soportar operaciones que no se pueden realizar. | Guía de uso |
+| Iterator | Permite recorrer elementos de una colección sin exponer su representación subyacente (lista, pila, árbol, etc.). | Guía de uso |
+| Mediator | Permite reducir las dependencias caóticas entre objetos. El patrón restringe las comunicaciones directas entre los objetos, forzándolos a colaborar únicamente a través de un objeto mediador. | Guía de uso |
+| Memento | Permite guardar y restaurar el estado previo de un objeto sin revelar los detalles de su implementación. | Guía de uso |
+| Observer | Permite definir un mecanismo de suscripción para notificar a varios objetos sobre cualquier evento que le suceda al objeto que están observando. | Guía de uso |
+| State | Permite a un objeto alterar su comportamiento cuando su estado interno cambia. Parece como si el objeto cambiara su clase. | Guía de uso |
+| Strategy | Permite definir una familia de algoritmos, colocar cada uno de ellos en una clase separada y hacer sus objetos intercambiables. | Guía de uso |
+| Template | Define el esqueleto de un algoritmo en la superclase pero permite que las subclases sobrescriban pasos del algoritmo sin cambiar su estructura. | Guía de uso |
+| Visitor | Permite separar algoritmos de los objetos sobre los que operan. | Guía de uso |
 
 
 
