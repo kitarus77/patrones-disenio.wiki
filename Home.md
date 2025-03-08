@@ -9,6 +9,10 @@
 | Singleton | Clases mono instancia. | Guía de uso |
 
 ## Estructurales
+| Nombre | Descripción | Enlace |
+|--------------|--------------|--------------|
+|  |  | Guía de uso |
+|  |  | Guía de uso |
 
 ## Comportamiento
 
