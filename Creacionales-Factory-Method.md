@@ -9,61 +9,66 @@ El Factory Method es un patrón de diseño creacional que proporciona una forma 
 4. Quieres centralizar la lógica de creación. El patrón Factory permite controlar cómo se instancian los objetos, facilitando la administración del ciclo de vida de los mismos.
 
 ## Ejemplo del patrón Factory Method en Java y Spring Boot
-1. Definir una interfaz o clase base (en este caso, Producto)
+1. Definir una interfaz o clase base
 ```java
-public interface Producto {
-   void operar();
+public interface PagoService {
+    void procesarPago();
 }
 ```
-2. Implementaciones concretas de la interfaz (ProductoA y ProductoB)
+2. Implementaciones concretas de la interfaz
 ```java
-public class ProductoA implements Producto {
+@Service
+public class PagoPayPalService implements PagoService {
     @Override
-    public void operar() {
-        System.out.println("Operando con ProductoA");
+    public void procesarPago() {
+        System.out.println("Procesando pago con PayPal");
     }
 }
 
-public class ProductoB implements Producto {
+@Service
+public class PagoTarjetaCreditoService implements PagoService {
     @Override
-    public void operar() {
-        System.out.println("Operando con ProductoB");
+    public void procesarPago() {
+        System.out.println("Procesando pago con Tarjeta de Crédito");
     }
 }
 ```
 3. La clase Factory (donde se define el Factory Method)
 ```java
-public abstract class Fabrica {
-    public abstract Producto crearProducto();
-}
+@Service
+public class PagoServiceFactory {
 
-```
-4. Implementaciones concretas de la Factory
-```java
-public class FabricaProductoA extends Fabrica {
-    @Override
-    public Producto crearProducto() {
-        return new ProductoA(); // devuelve una instancia de ProductoA
-    }
-}
+    @Autowired
+    private PagoPayPalService pagoPayPalService;
 
-public class FabricaProductoB extends Fabrica {
-    @Override
-    public Producto crearProducto() {
-        return new ProductoB(); // devuelve una instancia de ProductoB
+    @Autowired
+    private PagoTarjetaCreditoService pagoTarjetaCreditoService;
+
+    public PagoService crearPagoService(String tipo) {
+        if (tipo.equalsIgnoreCase("paypal")) {
+            return pagoPayPalService;
+        } else if (tipo.equalsIgnoreCase("tarjeta")) {
+            return pagoTarjetaCreditoService;
+        }
+        throw new IllegalArgumentException("Servicio de pago no soportado");
     }
 }
 ```
-5. Usar la fábrica en el cliente
+4. Usar el Factory en un controlador de Spring Boot:
 ```java
-public class Cliente {
-    public static void main(String[] args) {
-        Fabrica fabrica = new FabricaProductoA();  // Puedes cambiar a FabricaProductoB fácilmente
-        Producto producto = fabrica.crearProducto();  // Aquí la creación está centralizada
+@RestController
+@RequestMapping("/pago")
+public class PagoController {
 
-        producto.operar();  // Esto puede ser un ProductoA o ProductoB
+    @Autowired
+    private PagoServiceFactory pagoServiceFactory;
+
+    @PostMapping("/procesar")
+    public String procesarPago(@RequestParam String tipoPago) {
+        PagoService pagoService = pagoServiceFactory.crearPagoService(tipoPago);
+        pagoService.procesarPago();
+        return "Pago procesado";
     }
 }
-
 ```
 ![image](https://github.com/user-attachments/assets/f27bdc8f-3e9d-49e1-8320-586cfef0d99f)
