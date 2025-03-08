@@ -1,4 +1,3 @@
-# Factory Method
 ## ¿Qué es el Factory Method?
 El Factory Method es un patrón de diseño creacional que proporciona una forma de crear objetos sin especificar la clase exacta del objeto que se va a crear. En lugar de instanciar directamente una clase, se delega la responsabilidad de la creación a una subclase o a un método específico (factory method). El patrón Factory Method es utilizado cuando tienes una superclase o interfaz con múltiples implementaciones, y necesitas crear objetos de estas implementaciones de manera flexible.
 
@@ -8,7 +7,7 @@ El Factory Method es un patrón de diseño creacional que proporciona una forma 
 3. Tu sistema debe ser flexible y escalable, permitiendo agregar nuevos tipos de objetos sin cambiar el código cliente.
 4. Quieres centralizar la lógica de creación. El patrón Factory permite controlar cómo se instancian los objetos, facilitando la administración del ciclo de vida de los mismos.
 
-## Ejemplo del patrón Factory Method en Java y Spring Boot
+## Ejemplo del patrón Factory Method en Java - Spring Boot
 1. Definir una interfaz o clase base
 ```java
 public interface PagoService {
