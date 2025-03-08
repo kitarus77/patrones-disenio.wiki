@@ -8,7 +8,7 @@ diseño particular de tu código.
 | Nombre | Descripción | Enlace |
 |--------------|--------------|--------------|
 | Factory Method | Proporciona una interfaz para la creación de objetos en una superclase, mientras permite a las subclases alterar el tipo de objetos que se crearán. | [Guía de uso](https://github.com/kitarus77/patrones-disenio/wiki/Factory-Method) |
-| Abstract Factory | Permite producir familias de objetos relacionados sin especificar sus clases concretas. | Guía de uso |
+| Abstract Factory | Permite producir familias de objetos relacionados sin especificar sus clases concretas. | [Guía de uso](https://github.com/kitarus77/patrones-disenio/wiki/Creacionales-%E2%80%90-Prototype) |
 | Prototype | Permite copiar objetos existentes sin que el código dependa de sus clases. | Guía de uso |
 | Builder | Permite construir objetos complejos paso a paso. Este patrón nos permite producir distintos tipos y representaciones de un objeto empleando el mismo código de construcción. | Guía de uso |
 | Singleton | Permite asegurarnos de que una clase tenga una única instancia, a la vez que proporciona un punto de acceso global a dicha instancia. | Guía de uso |
