@@ -7,9 +7,9 @@ diseño particular de tu código.
 ## Creacionales
 | Nombre | Descripción | Enlace |
 |--------------|--------------|--------------|
-| Factory Method | Permite delegar la creación de objetos a una subclase. Se usa cuando quieres ocultar la complejidad de la creación de objetos y delegarla a fábricas especializadas. | [Guía de uso](https://github.com/kitarus77/patrones-disenio/wiki/Creacionales-%E2%80%90-Factory-Method) |
+| Factory Method | Permite delegar la creación de objetos a una subclase.<br>Se usa cuando quieres ocultar la complejidad de la creación de objetos y delegarla a fábricas especializadas. | [Guía de uso](https://github.com/kitarus77/patrones-disenio/wiki/Creacionales-%E2%80%90-Factory-Method) |
 | Abstract Factory | Permite producir familias de objetos relacionados sin especificar sus clases concretas. | Guía de uso |
-| Prototype | Permite crear nuevos objetos clonando un objeto existente (prototipo) en lugar de crear uno nuevo desde cero. Es útil cuando la creación de un objeto es costosa o cuando necesitamos instanciar objetos similares con ligeras variaciones. | [Guía de uso](https://github.com/kitarus77/patrones-disenio/wiki/Creacionales-%E2%80%90-Prototype) |
+| Prototype | Permite crear nuevos objetos clonando un objeto existente (prototipo) en lugar de crear uno nuevo desde cero.<br>Es útil cuando la creación de un objeto es costosa o cuando necesitamos instanciar objetos similares con ligeras variaciones. | [Guía de uso](https://github.com/kitarus77/patrones-disenio/wiki/Creacionales-%E2%80%90-Prototype) |
 | Builder | Permite construir objetos complejos paso a paso. Este patrón nos permite producir distintos tipos y representaciones de un objeto empleando el mismo código de construcción. | Guía de uso |
 | Singleton | Permite asegurarnos de que una clase tenga una única instancia, a la vez que proporciona un punto de acceso global a dicha instancia. | Guía de uso |
 
