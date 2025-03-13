@@ -2,9 +2,9 @@
 El patrón Bridge es útil cuando tienes una jerarquía de clases compleja con abstracciones y implementaciones separadas, y necesitas cambiar alguna sin afectar a la otra. Es una solución que permite desacoplar la interfaz de la implementación, haciendo que ambas evolucionen de manera independiente.
 
 **Conceptos Clave:**
-* Abstracción: Define la interfaz (lo que se desea hacer).
-* Implementación: Define la implementación real (cómo se hace).
-* Bridge: Es la relación entre ambos, permite que las clases de la abstracción y de la implementación estén desacopladas pero trabajen juntas.
+* **Abstracción:** Define la interfaz (lo que se desea hacer).
+* **Implementación:** Define la implementación real (cómo se hace).
+* **Bridge:** Es la relación entre ambos, permite que las clases de la abstracción y de la implementación estén desacopladas pero trabajen juntas.
 
 ## ¿Cuándo usar el patrón Bridge?
 **1. Cuando quieras separar la interfaz de la implementación.** Si tienes una clase que necesita diferentes implementaciones, y las implementaciones pueden cambiar independientemente, usa Bridge.<br>
