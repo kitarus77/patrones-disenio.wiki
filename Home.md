@@ -4,7 +4,10 @@ habituales a problemas comunes en el diseño de
 software. Cada patrón es como un plano que se
 puede personalizar para resolver un problema de
 diseño particular de tu código.
+
 ## Creacionales
+Estos patrones se enfocan en la creación de objetos de una manera que sea adecuada para la situación, permitiendo la flexibilidad al crear instancias de clases y reduciendo el acoplamiento entre el cliente y la clase que necesita ser instanciada.
+
 | Nombre | Descripción | Enlace |
 |--------------|--------------|--------------|
 | Factory Method | Permite delegar la creación de objetos a una subclase.<br>Se usa cuando quieres ocultar la complejidad de la creación de objetos y delegarla a fábricas especializadas. | [Guía de uso](https://github.com/kitarus77/patrones-disenio/wiki/Creacionales-%E2%80%90-Factory-Method) |
@@ -14,6 +17,8 @@ diseño particular de tu código.
 | Singleton | Permite asegurarnos de que una clase tenga una única instancia, a la vez que proporciona un punto de acceso global a dicha instancia. | [Guía de uso](https://github.com/kitarus77/patrones-disenio/wiki/Creacionales-%E2%80%90-Singleton) |
 
 ## Estructurales
+Estos patrones se centran en la composición de clases y objetos, buscando optimizar la estructura de un sistema y cómo sus partes interactúan entre sí.
+
 | Nombre | Descripción | Enlace |
 |--------------|--------------|--------------|
 | Adapter | Permite la colaboración entre objetos con interfaces incompatibles. | Guía de uso |
@@ -25,6 +30,8 @@ diseño particular de tu código.
 | Proxy | Permite proporcionar un sustituto o marcador de posición para otro objeto. Un proxy controla el acceso al objeto original, permitiéndote hacer algo antes o después de que la solicitud llegue al objeto original. | Guía de uso |
 
 ## Comportamiento
+Estos patrones se enfocan en la interacción entre objetos y cómo distribuir la responsabilidad entre ellos.
+
 | Nombre | Descripción | Enlace |
 |--------------|--------------|--------------|
 | Chain Responsability | Permite pasar solicitudes a lo largo de una cadena de manejadores. Al recibir una solicitud, cada manejador decide si la procesa o si la pasa al siguiente manejador de la cadena. | Guía de uso |
