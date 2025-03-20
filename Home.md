@@ -22,7 +22,7 @@ Estos patrones se centran en la composición de clases y objetos, buscando optim
 | Nombre | Descripción | Enlace |
 |--------------|--------------|--------------|
 | Adapter | Permite la colaboración entre objetos con interfaces incompatibles. |  |
-| Bridge | Permite dividir una clase grande o un grupo de clases estrechamente relacionadas, en dos jerarquías separadas (abstracción e implementación) que pueden desarrollarse independientemente la una de la otra. |  |
+| Bridge | Permite dividir una clase grande o un grupo de clases estrechamente relacionadas, en dos jerarquías separadas (abstracción e implementación) que pueden desarrollarse independientemente la una de la otra. | [Guía de uso](https://github.com/kitarus77/patrones-disenio/wiki/Estructurales-%E2%80%90-Bridge) |
 | Composite | Permite componer objetos en estructuras de árbol y trabajar con esas estructuras como si fueran objetos individuales. |  |
 | Decorator | Permite añadir funcionalidades a objetos colocando estos objetos dentro de objetos encapsuladores especiales que contienen estas funcionalidades. |  |
 | Facade | Proporciona una interfaz simplificada a una biblioteca, un framework o cualquier otro grupo complejo de clases. |  |
