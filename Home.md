@@ -14,7 +14,6 @@ Estos patrones se enfocan en la creación de objetos de una manera que sea adecu
 | Abstract Factory | Permite producir familias de objetos relacionados sin especificar sus clases concretas. | Crear objetos de Pedido y Notificacion para diferentes regiones (ES, US) con la misma fábrica. |
 | [Prototype](https://github.com/kitarus77/patrones-disenio/wiki/Creacionales-%E2%80%90-Prototype)| Permite crear nuevos objetos clonando un objeto existente (prototipo) en lugar de crear uno nuevo desde cero.<br>Es útil cuando la creación de un objeto es costosa o cuando necesitamos instanciar objetos similares con ligeras variaciones. | Clonar plantillas de pedidos para generar nuevas órdenes similares. |
 | Builder | Crear objetos complejos paso a paso, evitando constructores enormes. | Crear un Pedido con muchos atributos opcionales (productos, descuentos, promociones). |
-| Singleton | Garantiza una única instancia de una clase en toda la aplicación. | Un cliente Kafka o un Logger centralizado. |
 
 ## Estructurales
 Estos patrones se centran en la composición de clases y objetos, buscando optimizar la estructura de un sistema y cómo sus partes interactúan entre sí.
