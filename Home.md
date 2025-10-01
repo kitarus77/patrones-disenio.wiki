@@ -10,10 +10,10 @@ Estos patrones se enfocan en la creación de objetos de una manera que sea adecu
 
 | Nombre | Descripción | Ejemplo |
 |--------------|--------------| ---------------|
-| [Factory Method](https://github.com/kitarus77/patrones-disenio/wiki/Creacionales-%E2%80%90-Factory-Method) | Permite crear objetos a través de una interfaz sin exponer la lógica de creación. | Crear distintos tipos de Pedido: estándar, urgente, con descuento. |
+| [Factory Method](https://github.com/kitarus77/patrones-disenio/wiki/Creacionales-%E2%80%90-Factory-Method) | Cuando necesitamos implementar un contrato de diferentes formas. | Crear distintos tipos de Pedido: estándar, urgente, con descuento. |
 | Abstract Factory | Permite producir familias de objetos relacionados sin especificar sus clases concretas. | Crear objetos de Pedido y Notificacion para diferentes regiones (ES, US) con la misma fábrica. |
 | [Prototype](https://github.com/kitarus77/patrones-disenio/wiki/Creacionales-%E2%80%90-Prototype)| Permite crear nuevos objetos clonando un objeto existente (prototipo) en lugar de crear uno nuevo desde cero.<br>Es útil cuando la creación de un objeto es costosa o cuando necesitamos instanciar objetos similares con ligeras variaciones. | Clonar plantillas de pedidos para generar nuevas órdenes similares. |
-| Builder | Construye objetos complejos paso a paso, separando la construcción de la representación. | Crear un Pedido con muchos atributos opcionales (productos, descuentos, promociones). |
+| Builder | Crear objetos complejos paso a paso, evitando constructores enormes. | Crear un Pedido con muchos atributos opcionales (productos, descuentos, promociones). |
 | Singleton | Garantiza una única instancia de una clase en toda la aplicación. | Un cliente Kafka o un Logger centralizado. |
 
 ## Estructurales
@@ -21,9 +21,9 @@ Estos patrones se centran en la composición de clases y objetos, buscando optim
 
 | Nombre | Descripción | Ejemplo |
 |--------------|--------------|--------------|
-| Adapter | Permite que una clase existente sea usada a través de una interfaz. | Adapter HTTP para llamar a otro microservicio (InventarioClientAdapter). |
+| Adapter | Implementación de una interfaz adaptada a las necesidades de otra entidad. | Adaptador JPA para persistir con dicha tecnología. |
 | Decorator | Permite añadir funcionalidades a objetos colocando estos objetos dentro de objetos encapsuladores especiales que contienen estas funcionalidades. | Añadir logging o métricas a servicios de negocio sin modificar la clase base. |
-| Facade | Proporciona una interfaz simplificada a una biblioteca, un framework o cualquier otro grupo complejo de clases. | Un servicio PedidoFacade que coordina validación, descuento y notificación. |
+| Facade | Simplificar un proceso complejo. | Un servicio que orquesta validación, descuento y notificación. |
 | Proxy | Un proxy controla el acceso al objeto original, permitiéndote hacer algo antes o después de que la solicitud llegue al objeto original. | Por ejemplo los Aspects de Spring AOP |
 | Composite | Permite componer objetos en estructuras de árbol y trabajar con esas estructuras como si fueran objetos individuales. | Manejar pedidos simples y combos como un solo objeto para cálculo de total. |
 
