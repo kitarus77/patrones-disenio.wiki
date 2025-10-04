@@ -76,3 +76,6 @@ public class PagoController {
     }
 }
 ```
+
+## Ejemplo práctico
+Todos los ejemplos los puedes encontrar en la rama master del repositorio patrones-disenio haciendo click en el siguiente [enlace](https://github.com/kitarus77/patrones-disenio)
